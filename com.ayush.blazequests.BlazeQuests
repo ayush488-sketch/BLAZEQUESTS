@@ -1,0 +1,13 @@
+name: BLAZEQUESTS
+version: 1.0.0
+main: com.ayush.blazequests.BlazeQuests
+api-version: '1.21'
+depend: [Vault, Essentials]
+commands:
+  quests:
+    description: Opens the BLAZEQUESTS 2D GUI
+    usage: /quests [reload]
+permissions:
+  blazequests.admin:
+    description: Reload BLAZEQUESTS config
+    default: op
